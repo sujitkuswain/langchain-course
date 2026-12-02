@@ -1,0 +1,22 @@
+About Sujit Kumar Swain
+
+Sujit Kumar Swain is a software engineer who works at Deutsche Telekom. He has been living in Kosice, Slovakia, for 6 years. He originally comes from India and moved to Slovakia for his career in the telecom and IT industry.
+
+Work
+At Deutsche Telekom, Sujit works on software and cloud projects. Outside his day job he is learning to build AI agents and RAG (Retrieval-Augmented Generation) applications with LangChain, OpenAI and Pinecone. His current side project is called "rag-gist", a small app that answers questions about his own documents.
+
+Life in Kosice
+Kosice is the second-largest city in Slovakia, located in the east of the country. Sujit likes walking along Hlavna ulica, the main street in the old town, and visiting St. Elisabeth Cathedral. After 6 years in the city he knows the best places for coffee and has picked up some basic Slovak phrases, such as "Dobry den" (good day) and "Dakujem" (thank you).
+
+Hobbies and interests
+- Exploring new AI tools and experimenting with large language models.
+- Travelling around Slovakia and neighbouring countries such as Hungary, Poland and Austria.
+- Cooking Indian food for friends and colleagues.
+
+Fun facts
+- His favourite programming language for AI experiments is Python.
+- He uses uv to manage his Python projects.
+- He prefers short, precise answers over long explanations.
+
+Goals
+Sujit wants to become an expert in building production-ready AI agents and to share what he learns with his colleagues at Deutsche Telekom.
